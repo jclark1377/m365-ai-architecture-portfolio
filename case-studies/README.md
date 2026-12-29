@@ -2,7 +2,11 @@
 
 [Back to portfolio](../README.md)
 
-Selected work across enterprise IT, Microsoft 365, applied AI, and independent consulting. These are professional experience summaries based on my resume and project records, updated October 6, 2026. They describe my contribution; employer-owned implementations and internal evidence are not distributed in this repository. Reference designs are labeled separately.
+Selected work across enterprise IT, Microsoft 365, applied AI, and independent consulting. These are professional experience summaries based on my resume and project records, updated December 29, 2026. They describe my contribution; employer-owned implementations and internal evidence are not distributed in this repository. Reference designs are labeled separately.
+
+## Automation & enablement
+
+[Business process improvement, workflow automation, governance and outcome measurement](automation-enablement/README.md).
 
 ## Power Apps case studies
 
@@ -14,8 +18,8 @@ The collection adds control-level examples, generalized architecture and SharePo
 
 | Work | Contribution and scale | Status |
 | --- | --- | --- |
-| Help Desk Copilot | Copilot Studio, approved SharePoint knowledge, Power Automate, and ManageEngine ServiceDesk ticket creation | Production deployment reported in resume |
-| Power Automate governance | Migrated 162 individually owned flows to centralized service-account ownership, Solutions, and connection references | Delivered |
+| Help Desk Copilot | Copilot Studio, approved SharePoint knowledge, Power Automate, and ManageEngine ServiceDesk ticket creation | Production deployment and ticket creation verified |
+| Power Automate governance | Reviewed approximately 162 flows; 25 targeted service-account edit access updates verified | Scoped governance review |
 | SharePoint governance | Ownership, lifecycle, permissions, metadata, and compliance visibility across approximately 800 sites | Professional experience |
 | Enterprise recovery | Recovered 12,302 of 13,558 items (90.7%); established validation and remediation procedures | Completed recovery result |
 | Consulting DMS and migration | Multi-site SharePoint DMS; assessment of approximately 115,000 files / 347 GB; resumable Azure Automation migration | DMS provisioned; migration in progress |
@@ -25,7 +29,7 @@ Scale figures describe the relevant estate or source inventory, not personal thr
 
 ## Warren Averett
 
-**Cloud Systems Administrator (AI & Microsoft 365 / Power Platform) | January 2026 - present**
+**Senior Cloud / M365 Collaboration Administrator | January 2026 - December 2026**
 
 ### Production Tier-1 Help Desk Copilot
 
@@ -33,7 +37,7 @@ Scale figures describe the relevant estate or source inventory, not personal thr
 
 **My contribution:** Architected and deployed a Copilot Studio agent grounded in approved SharePoint knowledge, with Power Automate integration to ManageEngine ServiceDesk. Defined instructions, fallback behavior, security guardrails, and human escalation. Prepared retrieval tests, response-consistency checks, and failure scenarios before release.
 
-**Result:** Moved first-line support from inbox triage toward governed intake and automated ticket creation. No ticket-deflection percentage or time-saving estimate is claimed here.
+**Result:** Verified production ticket creation and an escalation path from governed intake toward automated service-desk records. No ticket-deflection percentage or time-saving estimate is claimed here.
 
 **Stack:** Copilot Studio, SharePoint Online, Power Automate, ManageEngine ServiceDesk.
 
@@ -60,7 +64,7 @@ flowchart TD
 
 ### Power Platform governance and business workflows
 
-- Re-architected ownership of **162 Power Automate flows** using centralized service accounts, Solutions, connection references, and PowerShell-driven deployment.
+- Reviewed an estate of approximately **162 Power Automate flows**; targeted 28 workflows, added and verified service-account edit access on 25, confirmed two already had access, and held one for independence review. Used solution and connection-reference practices with documented dependencies.
 - Built Power Apps and Power Automate solutions for **Audit Engagement Letters, Company Kudos, and SALT Tax intake**, using structured SharePoint data, conditional logic, approvals, comments, and status tracking.
 - Recent Company Kudos work addressed multi-select data shaping, Teams message formatting, mentions, notification sequencing, and posted-status tracking. The latest notes still included testing; full acceptance is not asserted.
 - Recent SALT work separated new-request notification from assignment/completion processing and investigated unnecessary item updates and stalled runs. This remains an active troubleshooting effort in the latest project record.
@@ -112,7 +116,7 @@ Designed reusable AI-assistant boundaries separating source documents, ingestion
 
 ## Missile Defense Agency (DoD)
 
-**Senior Systems Engineer / Enterprise Architect | January 2023 - December 2025**
+**IT Specialist (Planning & Strategy) / Enterprise Architect | January 2023 - September 2025**
 
 - Provided enterprise architecture and modernization guidance for environments serving **10,000+ users and 30,000+ endpoints**.
 - Supported Zero Trust and Azure modernization across identity, device posture, least privilege, access control, and governance.
@@ -184,13 +188,13 @@ The following remain design exercises, separate from the professional experience
 
 [Review the DMS runbook](../sharepoint/enterprise-dms/README.md) · [Review automation controls](../power-platform/README.md)
 ## Architecture contributions across SAIC, Lockheed Martin, DoD, and Warren Averett
-Updated October 6, 2026. This progression connects Windows endpoint engineering and enterprise migration to governed business applications and AI architecture. User and device counts describe supported environments; they are not direct-report counts.
+Updated December 29, 2026. This progression connects Windows endpoint engineering and enterprise migration to governed business applications and AI architecture. User and device counts describe supported environments; they are not direct-report counts.
 | Organization | Architecture contribution | Scope and evidence |
 | --- | --- | --- |
 | SAIC | Windows deployment design for Army unmanned-aircraft tablets, physical training systems, and flight simulators; standardized images, MDT task sequences, drivers, and applications for off-network OS installation. Maintained the pilot training environment and supported flight-simulator integration. | Professional experience, June 2021–January 2022. Tablet imaging and Windows 11 design described in my project history. |
 | Lockheed Martin | Microsoft Teams deployment, enterprise data migration, and Windows 11 modernization across collaboration, endpoint, identity, and infrastructure services. | Professional experience, March 2022–January 2023; environment serving approximately 2,000 users. |
-| Missile Defense Agency / DoD | Target-state architecture, modernization roadmaps, SharePoint migration planning, identity and device controls, and operational runbooks. | Professional experience, January 2023–December 2025; environment serving 10,000+ users and 30,000+ endpoints. |
-| Warren Averett | Copilot Studio help-desk architecture, SharePoint governance, Power Platform ownership and ALM, and departmental intake applications and automation. | January 2026–present; approximately 800 help-desk users, 796 SharePoint sites, and 162 flows in the governance project. |
+| Missile Defense Agency / DoD | Target-state architecture, modernization roadmaps, SharePoint migration planning, identity and device controls, and operational runbooks. | Professional experience, January 2023–September 2025; environment serving 10,000+ users and 30,000+ endpoints. |
+| Warren Averett | Copilot Studio help-desk architecture, SharePoint governance, Power Platform ownership and ALM, and departmental intake applications and automation. | January 2026–December 2026; 796 SharePoint sites and an approximately 162-flow estate reviewed for governance. |
 ### SAIC: tablet, desktop, and flight-simulator deployment
 **Business need:** Provide repeatable Windows provisioning for physical systems supporting pilots and aircraft mechanics, including systems requiring off-network installation.
 **My contribution:** Designed Windows deployment configurations, maintained the pilot training environment, and used MDT to install operating systems on flight simulators. The deployment work covered images, task sequences, application installation, driver handling, and validation. Windows 11 implementation is part of the endpoint design experience; specific rollout dates and fleet-wide completion are not claimed.
