@@ -6,13 +6,13 @@ Selected work across enterprise IT, Microsoft 365, applied AI, and independent c
 
 ## Automation & enablement
 
-[Business process improvement, workflow automation, governance and outcome measurement](automation-enablement/README.md).
+[Business process improvement, workflow automation, governance and outcome measurement](automation-enablement/README.md) · [Flagship production-impact case studies](automation-enablement/production-impact.md) · [79-workstream directory](automation-enablement/project-directory.md).
 
 ## Power Apps case studies
 
 **[Power Apps & Power Platform collection](../power-platform/README.md)** — [Audit Engagement Letter app](../power-platform/audit-engagement-letter/README.md), [employee recognition](../power-platform/employee-recognition/README.md), and [tax-service intake](../power-platform/tax-service-intake/README.md).
 
-The collection adds control-level examples, generalized architecture and SharePoint schemas, Power Automate integration, DEV/UAT/PROD practices, and test scenarios. Reported delivery, observed configuration, and illustrative patterns are labeled separately; recognition and tax-intake acceptance remain open.
+The collection adds control-level examples, generalized architecture and SharePoint schemas, Power Automate integration, DEV/UAT/PROD practices, and test scenarios. Reported delivery, observed configuration, and illustrative patterns are labeled separately; core tax intake is owner-confirmed live; historical testing and later enhancement acceptance remain separately identified.
 
 ## Project highlights
 
@@ -66,8 +66,8 @@ flowchart TD
 
 - Reviewed an estate of approximately **162 Power Automate flows**; targeted 28 workflows, added and verified service-account edit access on 25, confirmed two already had access, and held one for independence review. Used solution and connection-reference practices with documented dependencies.
 - Built Power Apps and Power Automate solutions for **Audit Engagement Letters, Company Kudos, and SALT Tax intake**, using structured SharePoint data, conditional logic, approvals, comments, and status tracking.
-- Recent Company Kudos work addressed multi-select data shaping, Teams message formatting, mentions, notification sequencing, and posted-status tracking. The latest notes still included testing; full acceptance is not asserted.
-- Recent SALT work separated new-request notification from assignment/completion processing and investigated unnecessary item updates and stalled runs. This remains an active troubleshooting effort in the latest project record.
+- Recent Company Kudos work addressed multi-select data shaping, Teams message formatting, mentions, notification sequencing, and posted-status tracking. The historical notes included testing; the owner reported core rollout, with later presentation acceptance tracked separately.
+- Recent SALT work separated new-request notification from assignment/completion processing and investigated unnecessary item updates and stalled runs. These were historical testing activities; the owner confirmed the core workflow went live following testing, pilot feedback and adjustments. Individual enhancements remain separately documented.
 
 **Engineering emphasis:** Supportable ownership, explicit workflow states, reliable connector references, and validation of side effects.
 
