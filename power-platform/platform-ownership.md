@@ -5,13 +5,13 @@
 
 My experience brings together Power Automate governance, Power Apps business solutions, production Copilot Studio integration, and Microsoft 365 operations. This is the foundation I bring to Power Platform Owner, Technical Platform Owner, and Power Platform Lead opportunities.
 
-## Featured work: governance transformation across 162 flows
+## Featured work: governance across an approximately 162-flow estate
 
 **Business problem:** Individually owned automation creates dependencies on the continued availability of each owner and their connections. A maintainable estate needs deliberate ownership and deployment practices.
 
-**My contribution:** Reorganized 162 Power Automate flows without disrupting production and created a dedicated flow service account to centralize ownership. Recovered flows whose original owners had left and brought them under the dedicated flow account. Moved automation away from dependence on individual employees’ accounts, using Solutions and connection references to support maintainability. The career record also describes PowerShell-driven deployment work.
+**My contribution:** Reviewed approximately 162 Power Automate flows as an estate. Audited a targeted group of 28 workflows for service-account edit access, added and verified edit access on 25, confirmed two already had access, and held one for independence review. Used dedicated service-account access and solution/connection-reference practices to reduce reliance on individual owners while preserving existing connection dependencies.
 
-**Result:** Maintained production continuity during the reorganization while establishing centralized flow ownership and reducing dependency on individual employees’ accounts. The 162-flow scope is reported in career records; the dedicated-account creation, recovery of flows belonging to departed owners, and continuity outcome are confirmed by my project account. No availability percentage, incident-rate reduction, or cost saving is claimed.
+**Result:** Verified service-account edit access on 27 of the 28 targeted workflows, including two that already had access. The approximately 162-flow estate is a scope figure, not a completed migration count. Edit access is not the same as transferring all connections or ownership. No availability percentage, incident-rate reduction, or cost saving is claimed.
 
 **Ownership model:** A dedicated flow service account provided a stable ownership identity for the automations. This reduced the risk of business processes depending on one employee’s account or continued employment.
 
@@ -21,15 +21,13 @@ My experience brings together Power Automate governance, Power Apps business sol
 
 ## Recovering flows after owner departures
 
-Recovered flows whose original owners had left the organization and brought them under the dedicated flow service account. This addressed continuity and maintainability risks when business automation depended on an individual employee’s account.
-
-The recovery work formed part of the broader governance effort. The number of affected flows is not separately quantified, and the 162-flow estate total should not be read as an orphaned-flow count. Specific recovery procedures and migration checks are not detailed in the available project account.
+Scoped ownership and service-account access review addressed continuity and maintainability risks when business automation depended on an individual employee’s account. The approximately 162-flow estate total should not be read as an orphaned-flow count. Existing connection dependencies and business-owner review remained important.
 
 ## Delivery and operations across the platform
 
 | Area | Documented contribution | Relevance to platform ownership |
 | --- | --- | --- |
-| Automation governance | 162-flow reorganization without production disruption; dedicated flow service account, Solutions, and connection references | Production continuity and centralized ownership |
+| Automation governance | Approximately 162-flow estate; verified edit access on 25 targeted workflows; dedicated service-account access and solution practices | Supportability and reduced individual-owner dependency |
 | Business applications | Engagement-letter modernization, recognition, and tax intake | Connecting business requirements to supported applications |
 | Production integration | Copilot Studio help desk with SharePoint knowledge and automated ticket creation | Operating across service boundaries and human escalation |
 | Information governance | Approximately 800 SharePoint sites covering ownership, permissions, lifecycle, metadata, and compliance visibility | Managing a major data and access dependency for Microsoft 365 solutions |
@@ -48,7 +46,7 @@ These projects show the implementation detail behind the governance story: forms
 
 ## Delivery approach and reusable practices
 
-Understand the business process, clarify ownership and permissions, validate the integration, and include support and recovery in the release plan. Enterprise IT, identity, SharePoint, and migration experience informs this approach.
+Understand the business process, clarify ownership and permissions, validate the integration, and include support and recovery in the release plan. [Business impact and maker enablement](../case-studies/automation-enablement/README.md) describes proposed measurement and governance practices. Enterprise IT, identity, SharePoint, and migration experience informs this approach.
 
 The public [DEV/UAT/PROD guide](alm-and-operations.md), [integration guide](flow-integration.md), and [test matrix](testing-and-troubleshooting.md) provide recommended practices and reusable examples. They are not app-specific release histories or completed acceptance records.
 

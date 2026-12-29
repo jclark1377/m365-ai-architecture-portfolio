@@ -14,7 +14,7 @@ Private conversation links, names, exact timestamps, tenant addresses, identifie
 | Group-backed preparer ComboBox and SharePoint Person mapping | User-supplied app configuration reviewed | Configuration evidence, not complete runtime acceptance |
 | Recognition intake, approvals, rejection comments, Teams publishing | Existing project catalog and later user feedback | Test activity and implementation documented; final presentation acceptance open |
 | Tax intake, assignment/completion work | Existing project record plus user-supplied payloads and errors | Latest evidence includes unresolved validation/routing failures |
-| 162-flow governance migration | Existing portfolio/profile | Portfolio-wide reported result, not per-app flow count |
+| Approximately 162-flow estate review; 25 targeted service-account edit access updates verified | Project record and scoped validation | Estate size is not a migration count; edit access does not establish connection transfer |
 | Public schemas, diagrams, formulas, release plan, test matrix | New generalized documentation | Illustrative/recommended, not copied production assets |
 
 ## Results that can be stated
@@ -23,7 +23,7 @@ The portfolio demonstrates business-form modernization, typed SharePoint integra
 
 No numerical time saving, adoption rate, service-level improvement, flawless production operation, or completed business acceptance is inferred. Document generation, signing, or client delivery in the engagement app is not established.
 
-Future outcome reporting should use an agreed baseline and measurement period: request-to-assignment time, missing-field rate, failed-notification rate, duplicate output count, and user acceptance. These are proposed measures, not measured results.
+The [automation and enablement case study](../case-studies/automation-enablement/README.md) proposes outcome definitions and a continuous-improvement lifecycle. Future outcome reporting should use an agreed baseline and measurement period: request-to-assignment time, missing-field rate, failed-notification rate, duplicate output count, and user acceptance. These are proposed measures, not measured results.
 
 ## Sanitization and screenshots
 

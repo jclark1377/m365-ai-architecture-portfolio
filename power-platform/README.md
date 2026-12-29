@@ -9,7 +9,7 @@ My work connects Power Apps forms to structured SharePoint records and Power Aut
 
 My Power Platform work combines governance across an automation estate with hands-on business application delivery and enterprise Microsoft 365 operations.
 
-- **162-flow governance transformation:** Reorganized 162 Power Automate flows without disrupting production and created a dedicated flow service account to centralize ownership. Recovered flows whose original owners had left and brought them under the dedicated account. Used Solutions and connection references to reduce reliance on individual employees’ accounts and improve maintainability.
+- **Platform governance:** Reviewed an approximately 162-flow estate and audited 28 targeted workflows: verified newly added service-account edit access on 25, two already had access, and one remained under review. Applied solution and connection-reference practices to improve maintainability.
 - **Production service integration:** Deployed a Copilot Studio help desk solution with approved SharePoint knowledge and automated ticket creation.
 - **Business application delivery:** Built engagement-letter, recognition, and tax-intake solutions using Power Apps, SharePoint, and Power Automate; current acceptance status is documented per project.
 - **Enterprise operational foundation:** SharePoint governance across approximately 800 sites, identity and permissions experience, recovery procedures, and repeatable migration automation.
@@ -37,7 +37,7 @@ My Power Platform work combines governance across an automation estate with hand
 
 Legacy form modernization; canvas-app form design; SharePoint Person and Choice fields; Power Fx validation; Power Automate approvals and notifications; Teams integration; application lifecycle management (ALM); connection ownership; testing and support handoff.
 
-Related platform experience includes a reported migration of **162 Power Automate flows** to centralized governance, Solutions, and connection references. This is a portfolio-wide result, not a count of flows supporting these three apps.
+The approximately **162 Power Automate flows** describe an estate-wide review, not a count of completed migrations or flows supporting these three apps. See [automation and enablement](../case-studies/automation-enablement/README.md) for the process discovery, governance, and measurement approach.
 
 ## How to read this collection
 
