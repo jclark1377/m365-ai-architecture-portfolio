@@ -38,9 +38,9 @@ These are related professional contributions, not a claim that one Power Platfor
 
 ## Business applications as delivery evidence
 
-- **[Audit Engagement Letter app](audit-engagement-letter/README.md):** Legacy form modernization using Power Apps, SharePoint, and Power Automate. Approximately 65 fields and eight screens are reported, with actual preparer-control configuration reviewed. Final acceptance is not established in the available evidence.
+- **[Audit Engagement Letter app](audit-engagement-letter/README.md):** Legacy form modernization using Power Apps, SharePoint, and Power Automate. 53+ fields are documented, with actual preparer-control configuration reviewed. Original form was live; later enhancement acceptance remains separate.
 - **[Employee recognition](employee-recognition/README.md):** Intake, review, rejection feedback, and Teams publishing. Later presentation changes remain in testing.
-- **[Tax-service intake](tax-service-intake/README.md):** Structured requests, assignment/completion processing, and notification troubleshooting. End-to-end acceptance remains open.
+- **[Tax-service intake](tax-service-intake/README.md):** Structured requests, assignment/completion processing, and notification troubleshooting. Core workflow owner-confirmed live after testing, pilot feedback and adjustments; historical troubleshooting retained.
 
 These projects show the implementation detail behind the governance story: forms, data contracts, connectors, user feedback, failure diagnosis, and acceptance testing.
 

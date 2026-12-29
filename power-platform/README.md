@@ -18,11 +18,13 @@ My Power Platform work combines governance across an automation estate with hand
 
 ## Featured case studies
 
+[Flagship production-impact project summaries](../case-studies/automation-enablement/production-impact.md) · [79-workstream directory](../case-studies/automation-enablement/project-directory.md).
+
 | Project | Business focus | Evidence and delivery status |
 | --- | --- | --- |
-| [Audit Engagement Letter app](audit-engagement-letter/README.md) | Legacy form modernization and accountable letter preparation | Built solution reported; actual person-picker configuration reviewed. Final acceptance not established. |
-| [Employee recognition](employee-recognition/README.md) | Nomination intake, review, and Teams publication | App/flow work and test outputs documented; later presentation changes remain in testing. |
-| [Tax-service intake](tax-service-intake/README.md) | Structured requests, assignment, and completion notifications | Built application reported; flow payloads and failures reviewed. End-to-end acceptance remains open. |
+| [Audit Engagement Letter app](audit-engagement-letter/README.md) | Legacy form modernization and accountable letter preparation | 🟢 Live — original form; actual person-picker reviewed; later enhancements tracked separately. |
+| [Employee recognition](employee-recognition/README.md) | Nomination intake, review, and Teams publication | Core publication reported; later presentation acceptance remains separate. |
+| [Tax-service intake](tax-service-intake/README.md) | Structured requests, assignment, and completion notifications | 🟢 Live — owner-confirmed core solution; historical flow payloads and failures reviewed. |
 
 ## Engineering details
 
