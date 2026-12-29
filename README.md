@@ -6,9 +6,9 @@
   <strong><a href="evidence/README.md">PROJECT EVIDENCE</a> &nbsp; / &nbsp; <a href="power-platform/README.md">POWER PLATFORM</a> &nbsp; / &nbsp; <a href="case-studies/README.md">CASE STUDIES</a></strong>
 </p>
 
-# Architecture that connects to delivery.
+# Business Automation & Enablement | Power Platform | Applied AI
 
-I’m **Jonathan “Jay” Clark**. I connect business processes, governed information, and automation across Microsoft 365, Power Platform, and applied AI. This portfolio brings together the architecture, implementation details, and engineering methods behind that work.
+I’m **Jonathan “Jay” Clark**. I partner with business leaders, frontline employees, IT and Security to uncover operational inefficiencies and deliver secure, scalable automation. My work spans business discovery, value assessment, architecture, hands-on development, testing, pilot feedback, production rollout, adoption, and continuous improvement using Microsoft Power Platform, Microsoft 365, Azure AI and scoped CRM workflows.
 
 **21+ years in enterprise IT** · **The Cyber Consultants** · **Open to platform leadership and solutions architecture opportunities**
 
@@ -16,9 +16,24 @@ I’m **Jonathan “Jay” Clark**. I connect business processes, governed infor
 
 ## Automation & enablement
 
+![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=flat-square) ![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-0078D4?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&labelColor=333333) ![SharePoint](https://img.shields.io/badge/SharePoint-008272?style=flat-square) ![Azure AI](https://img.shields.io/badge/Azure%20AI-0078D4?style=flat-square)
+
+
 **[Business process improvement and automation →](case-studies/automation-enablement/README.md)**
 
-A portfolio of hands-on workflow discovery, Power Apps and Power Automate delivery, secure Copilot Studio escalation, maker governance, operational readiness, and outcome measurement. The case study connects business needs to implemented work, verified results and an explicit continuous-improvement method.
+A portfolio of hands-on workflow discovery, Power Apps and Power Automate delivery, secure Copilot Studio escalation, maker governance, operational readiness, and outcome measurement.
+
+**[From discovery to production — flagship case studies](case-studies/automation-enablement/production-impact.md)** · **[79 workstreams in 9 capability areas](case-studies/automation-enablement/project-directory.md)** · **[Illustrative business impact dashboard](case-studies/automation-enablement/README.md#featured-dashboard-automation-business-impact)**
+
+| Confirmed production and scoped results | What they demonstrate |
+| --- | --- |
+| 🟢 Live — specialist request queue | Structured intake, assignment and lifecycle updates; core workflow owner-confirmed live. |
+| 🟢 Live — Copilot support | Production ticket escalation verified. |
+| 🟢 Live — original engagement-letter form | Conditional application modernization; later enhancements tracked separately. |
+| 25 verified edit-access additions in a 28-flow review | Supportability and governance, distinct from the approximately 162-flow estate size. |
+| 1,305-file migration pilot | Bounded validation; broader source inventory is not completed volume. |
+
+The project directory distinguishes live, built, delivered, contributed, design, pilot, and verification-pending work. It does not imply 79 unique production deployments.
 
 ## Explore the work
 
