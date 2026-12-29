@@ -4,6 +4,12 @@
 
 My approach starts with the people doing the work: observe the workflow, understand delays and handoffs, agree on what improvement means, and build a solution the business can operate and support. These sanitized project summaries distinguish implemented work, verified outcomes, and reference practices.
 
+## Featured case studies and project directory
+
+[From business discovery to production](production-impact.md) describes five flagship project areas, the delivery lifecycle, personal responsibilities, governance, testing and business outcomes. [79-workstream directory](project-directory.md) groups related work across nine capability areas. Status reflects the scope of my actual contribution, not a count of independently deployed products.
+
+**🟢 Live — Production:** The specialist service-request queue is owner-confirmed live after testing and adjustments; production help-desk escalation was verified and the original engagement-letter form was live. Subsequent enhancements and design/pilot work retain their own status.
+
 ## Featured dashboard: automation business impact
 
 ![Illustrative Power BI-style leadership dashboard with synthetic workflow data](business-impact-dashboard.png)
@@ -17,7 +23,7 @@ This demonstration translates automation activity into leadership decisions: pri
 | Business problem | My contribution | Outcome and evidence boundary |
 | --- | --- | --- |
 | Requests fragmented across email | Built a Power Apps / SharePoint queue; separated creation, assignment and completion notifications; tested category handling and recipients. | Structured ownership and visibility; end-to-end acceptance remains open. [Tax-service intake](../../power-platform/tax-service-intake/README.md) |
-| Legacy audit form | Modernized a conditional engagement-letter form with validation, typed fields and workflow notifications. | Built form and reviewed configuration; later enhancements prepared for acceptance testing. [Engagement-letter app](../../power-platform/audit-engagement-letter/README.md) |
+| Legacy audit form | Modernized a conditional engagement-letter form with validation, typed fields and workflow notifications. | 🟢 Live — original form; later enhancements prepared for acceptance testing. [Engagement-letter app](../../power-platform/audit-engagement-letter/README.md) |
 | Repetitive support intake | Deployed a Copilot Studio assistant grounded in approved knowledge, with service-desk escalation through Power Automate. | Production ticket creation verified; no measured deflection or cost savings asserted. [Help desk](../README.md#production-tier-1-help-desk-copilot) |
 | Dependence on individual flow owners | Reviewed an approximately 162-flow estate. Added and verified service-account edit access on 25 of 28 targeted workflows; two already had access and one remained under review. | Scoped governance improvement, not a claim every connection or owner changed. [Platform ownership](../../power-platform/platform-ownership.md) |
 | Distributed field support | Standardized repeatable deployment, inventory visibility, staging and technician handoffs. | Consistent readiness and recovery practices; no unverified uptime or app-delivery claim. |
