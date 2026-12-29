@@ -5,7 +5,9 @@
 
 ## Business problem and contribution
 
-The engagement-letter workflow needed a modern form experience in place of legacy InfoPath forms, with structured request data and an accountable person responsible for preparing a letter. The existing professional record describes a built Power Apps, SharePoint, and Power Automate solution spanning approximately **65 fields and eight screens**. Those figures describe reported scope; they are not independently recounted from an app export.
+**🟢 Live — Production (original form); later enhancement acceptance remains separate.**
+
+The engagement-letter workflow needed a modern form experience in place of legacy InfoPath forms, with structured request data and an accountable person responsible for preparing a letter. The existing professional record describes a built Power Apps, SharePoint, and Power Automate solution spanning **53+ fields**. Those figures describe reported scope; they are not independently recounted from an app export.
 
 My contribution represented here is form modernization, SharePoint integration, workflow integration, and hands-on troubleshooting of a required group-backed person picker. The reviewed app configuration demonstrates a single-select ComboBox, required data card, directory display-name search, mapping to a SharePoint Person record, and field-level error feedback.
 
@@ -60,9 +62,9 @@ Priority tests are: required preparer missing; valid selection saved and reopene
 
 ## Results and limits
 
-- Built modernization reported across approximately 65 fields and eight screens.
+- Built modernization reported across 53+ fields.
 - Concrete implementation evidence for the group-backed person picker and SharePoint mapping.
 - Demonstrates integration and troubleshooting depth beyond a static form mockup.
-- Final acceptance, adoption, cycle-time reduction, and production reliability metrics were not supplied.
+- The original form was in production; final acceptance of later enhancements, adoption, cycle-time reduction and reliability metrics are not established.
 
 [Evidence and publication scope](../evidence-and-results.md)
