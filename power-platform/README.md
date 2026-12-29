@@ -1,48 +1,38 @@
-# Power Platform Governance, Operations & Application Delivery
-[Back to portfolio](../README.md)
+# Power Platform | Business automation and enablement
 
-**Automation governance, maintainable ownership, enterprise integration, and business applications.**
+[Portfolio home](../README.md) · [Business impact case studies](../case-studies/automation-enablement/production-impact.md) · [All projects](../case-studies/automation-enablement/project-directory.md)
 
-My work connects Power Apps forms to structured SharePoint records and Power Automate processes. These case studies show requirements translation, form controls, data shaping, workflow troubleshooting, and the operational practices needed to maintain business applications.
+I design, build, test and support business applications and automated workflows. I connect the business problem to the right low-code tool, the data, permissions, integrations and ongoing ownership.
 
-## Power Platform governance and operational delivery
+## Featured projects
 
-My Power Platform work combines governance across an automation estate with hands-on business application delivery and enterprise Microsoft 365 operations.
-
-- **Platform governance:** Reviewed an approximately 162-flow estate and audited 28 targeted workflows: verified newly added service-account edit access on 25, two already had access, and one remained under review. Applied solution and connection-reference practices to improve maintainability.
-- **Production service integration:** Deployed a Copilot Studio help desk solution with approved SharePoint knowledge and automated ticket creation.
-- **Business application delivery:** Built engagement-letter, recognition, and tax-intake solutions using Power Apps, SharePoint, and Power Automate; current acceptance status is documented per project.
-- **Enterprise operational foundation:** SharePoint governance across approximately 800 sites, identity and permissions experience, recovery procedures, and repeatable migration automation.
-
-**[Read the platform ownership overview](platform-ownership.md)** for contributions, outcomes, and supporting experience.
-
-## Featured case studies
-
-[Flagship production-impact project summaries](../case-studies/automation-enablement/production-impact.md) · [79-workstream directory](../case-studies/automation-enablement/project-directory.md).
-
-| Project | Business focus | Evidence and delivery status |
+| Solution | My contribution | Business value and status |
 | --- | --- | --- |
-| [Audit Engagement Letter app](audit-engagement-letter/README.md) | Legacy form modernization and accountable letter preparation | 🟢 Live — original form; actual person-picker reviewed; later enhancements tracked separately. |
-| [Employee recognition](employee-recognition/README.md) | Nomination intake, review, and Teams publication | Core publication reported; later presentation acceptance remains separate. |
-| [Tax-service intake](tax-service-intake/README.md) | Structured requests, assignment, and completion notifications | 🟢 Live — owner-confirmed core solution; historical flow payloads and failures reviewed. |
+| [Tax service request queue](tax-service-intake/README.md) | Built structured intake, assignment, urgency and completion notifications using Power Apps, SharePoint and Power Automate. | 🟢 Core workflow live; clear ownership and lifecycle visibility. |
+| [Audit engagement letters](audit-engagement-letter/README.md) | Modernized legacy InfoPath with 53+ fields, conditional logic, validation and workflow integration. | 🟢 Original app live; later enhancements and acceptance separate. |
+| [Copilot support assistant](../case-studies/README.md#production-tier-1-help-desk-copilot) | Designed and deployed a knowledge-grounded Copilot Studio agent with confirmed service-desk ticket escalation through Power Automate. | 🟢 Production ticket creation verified; no measured deflection savings claimed. |
+| [Employee recognition](employee-recognition/README.md) | Built nomination intake, review, approvals and Teams publication. | Core publication reported; later presentation acceptance separate. |
+| [Automation ownership and governance](platform-ownership.md) | Reviewed approximately 162 flows; on 28 targeted workflows, added and verified service-account edit access to 25, confirmed two already had access, one held for review. | 27 of 28 targeted flows verified accessible; reduced individual-account dependency. |
+| [Incident coordination, finance recovery, Power Pages and other workstreams](../case-studies/automation-enablement/project-directory.md#enterprise-automation-and-governance) | Built structured case tracking and notification controls, restored four finance workflows, developed a customer-facing site. | Documented operational contributions; individual release statuses in directory. |
 
-## Engineering details
+## Power Platform skills and business value
 
-- [SharePoint data models](data-models.md): field types, ownership, validation, and synthetic schemas.
-- [Power Fx control examples](power-fx-examples.md): person selection, record shape, form validation, and save feedback.
-- [Power Automate integration](flow-integration.md): event boundaries, multi-select formatting, recipients, and duplicate handling.
-- [DEV → UAT → PROD and operations](alm-and-operations.md): solutions, configuration, release gates, permissions, and recovery.
-- [Testing and troubleshooting](testing-and-troubleshooting.md): acceptance scenarios and lessons from reported failures.
-- [Evidence, results, and publication scope](evidence-and-results.md): what is supported and what is illustrative.
+| Capability | What I use it for |
+| --- | --- |
+| Power Apps / Power Fx | User-friendly canvas forms, validations, conditional fields and structured records. [Examples](power-fx-examples.md) |
+| Power Automate | Cloud workflows, approvals, assignment, notification, error handling, connector integration and duplicate controls. [Integration guide](flow-integration.md) |
+| Dataverse / SharePoint | Data modeling, choice and person fields, security roles, permissions, and governed data access. [Data models](data-models.md) |
+| Power BI / Power Query | Analyze workflow volume, elapsed time, exceptions and business value; [illustrative dashboard and DAX measures](../case-studies/automation-enablement/power-bi-build-guide.md). |
+| Copilot Studio | Approved-knowledge agents, controlled actions through flows, human confirmation, and operational escalation. [Agent and evaluation patterns](../copilot-ai/README.md) |
+| Power Pages | Customer-facing intake and self-service design; built site described in [directory](../case-studies/automation-enablement/project-directory.md#enterprise-automation-and-governance). |
+| Governance and ALM | Environment strategy, DLP and connector review, solution and connection references, service accounts, maker guidance, release gates, monitoring and recovery. [ALM and operations](alm-and-operations.md) |
 
-## Relevant capabilities for employers and clients
+## How I deliver
 
-Legacy form modernization; canvas-app form design; SharePoint Person and Choice fields; Power Fx validation; Power Automate approvals and notifications; Teams integration; application lifecycle management (ALM); connection ownership; testing and support handoff.
+**Discover → Prioritize → Design → Develop → Test → Pilot → Adjust → Deploy → Support → Measure.**
 
-The approximately **162 Power Automate flows** describe an estate-wide review, not a count of completed migrations or flows supporting these three apps. See [automation and enablement](../case-studies/automation-enablement/README.md) for the process discovery, governance, and measurement approach.
+I work with business owners, security and IT to confirm requirements and release readiness. I test realistic workflow inputs, optional recipients, permission boundaries, exceptions and recovery, and use feedback to improve solutions.
 
-## How to read this collection
+[Testing and troubleshooting](testing-and-troubleshooting.md) · [Power Platform ownership evidence](platform-ownership.md) · [Evidence and results](evidence-and-results.md) · [Automation strategy and measurement](../case-studies/automation-enablement/README.md)
 
-Project summaries describe supported professional experience. Generalized requirements, schemas, diagrams, formulas, and release practices are explicitly labeled where they reconstruct a safe public example. They are not employer solution exports or evidence that every control was deployed. No measured time savings, production success rate, or final sign-off is claimed without supporting records.
-
-No screenshots are included: the reviewed material did not provide a verified, sanitized screenshot suitable for publication. See the [publication scope](evidence-and-results.md).
+The 162-flow figure is the reviewed estate, not a count of migrated flows or deployed apps. Technical samples are sanitized, and the Power BI dashboard uses synthetic data. Individual project statuses and actual outcomes are identified in the linked case studies; no unsupported savings or sign-off is claimed.
