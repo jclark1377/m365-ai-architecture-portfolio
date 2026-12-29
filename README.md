@@ -1,3 +1,49 @@
+# Jonathan “Jay” Clark | Automation & Enablement
+
+**Business process improvement • Power Platform • Copilot Studio • Enterprise technology leadership**
+
+I help business teams replace manual workflows with practical, supportable automation. I work with process owners, IT and Security from discovery and prioritization through architecture, development, testing, pilot feedback, production rollout and continuous improvement.
+
+**Start here:** [Automation & enablement case studies](case-studies/automation-enablement/production-impact.md) · [Power Platform portfolio](power-platform/README.md) · [Business impact dashboard](case-studies/automation-enablement/README.md#featured-dashboard-automation-business-impact) · [Full project directory](case-studies/automation-enablement/project-directory.md)
+
+## Selected projects — what I did and why it matters
+
+| Business need | My contribution | Business value / status |
+| --- | --- | --- |
+| Manual request intake and follow-up | [Built a Power Apps / SharePoint service queue with Power Automate](power-platform/tax-service-intake/README.md). Routed new, assigned and completed requests. | Clear ownership, fewer manual status checks; core workflow live. |
+| Legacy forms | [Modernized an InfoPath engagement-letter form](power-platform/audit-engagement-letter/README.md) with 53+ fields, conditional logic and notifications. | Structured, validated intake; original form live. Later enhancements tracked separately. |
+| Repetitive service desk requests | [Designed and deployed a Copilot Studio support agent](case-studies/README.md#production-tier-1-help-desk-copilot) using approved knowledge and confirmed escalation to the service desk. | Support requests carry useful context; production ticket creation verified. |
+| Automation continuity and governance | [Reviewed approximately 162 flows](power-platform/platform-ownership.md); verified service-account edit access on 27 of 28 targeted flows (25 newly added, two already accessible). | Less reliance on an individual's account; scoped access review delivered. |
+| Enterprise information governance | Reviewed ownership and prioritized risk across approximately 796 SharePoint sites. | Visibility into site ownership and lifecycle risks; scope figure, not savings. |
+| Document migration and recovery | [Built repeatable PowerShell migration and reconciliation methods](case-studies/property-portfolio-dms/README.md). | 1,305-file pilot validated within its documented scope; larger migration separate. |
+
+## How I lead automation delivery
+
+1. Observe current processes; identify delays, handoffs, exceptions and manual effort.
+2. Prioritize opportunities by business value, feasibility, risk and readiness.
+3. Design the solution and data model with business owners, IT and Security.
+4. Build, test and pilot; gather user feedback and fix issues before release.
+5. Deploy with ownership, support documentation, training and ongoing monitoring.
+6. Use Power BI and workflow metrics to measure cycle time, exceptions, adoption and capacity returned; refine based on results.
+
+## Explore my capabilities
+
+| Area | What to review |
+| --- | --- |
+| **Power Apps, Power Automate, Dataverse, SharePoint** | [Applications and integration](power-platform/README.md) · [Power Fx](power-platform/power-fx-examples.md) · [Flow integration](power-platform/flow-integration.md) |
+| **Process improvement, automation strategy and business value** | [Delivery lifecycle and flagship projects](case-studies/automation-enablement/production-impact.md) · [Power BI example and DAX](case-studies/automation-enablement/power-bi-build-guide.md) |
+| **Power Platform governance and citizen development** | [Platform ownership](power-platform/platform-ownership.md) · [ALM and operations](power-platform/alm-and-operations.md) · [Testing](power-platform/testing-and-troubleshooting.md) |
+| **Copilot Studio and applied AI** | [Production support integration](case-studies/README.md#help-desk-request-and-escalation-flow) · [AI evaluation practices](copilot-ai/README.md) · [MCP reference design](mcp/tcc-core-mcp/README.md) |
+| **Microsoft 365, infrastructure and enterprise architecture** | [Career case studies](case-studies/README.md) · [Architecture](architecture/README.md) · [DMS case study](case-studies/property-portfolio-dms/README.md) |
+| **Project evidence and technical depth** | [Evidence register](evidence/claim-register.md) · [Runnable sample verification](evidence/verification-guide.md) · [79 workstreams across nine capability areas](case-studies/automation-enablement/project-directory.md) |
+
+**Microsoft certifications:** [Agentic AI Business Solutions Architect Expert (AB-100)](https://learn.microsoft.com/en-us/users/jonathanclark-3652/credentials/certification/agentic-ai-business-solutions-architect?tab=credentials-tab) · [Azure AI Apps and Agents Developer Associate (AI-103)](https://learn.microsoft.com/en-us/users/jonathanclark-3652/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab)
+
+The public dashboard uses synthetic data to demonstrate measurement, not employer savings. Production results, pilots, proposed designs and personal contributions are labeled in each case study. Confidential source code, records and system details are excluded.
+
+<details>
+<summary><strong>Explore the in-depth architecture, technical evidence and additional experience</strong></summary>
+
 <p align="center">
   <img src="assets/portfolio-banner.svg" alt="Jonathan Jay Clark — Microsoft 365, Power Platform and Applied AI. Architecture into delivery." width="100%" />
 </p>
@@ -220,3 +266,6 @@ Employer-owned source, customer records, credentials, tenant identifiers, and pr
 ---
 
 **Jonathan “Jay” Clark** · Microsoft 365 / Power Platform / Enterprise AI & Solutions Architecture
+
+
+</details>
