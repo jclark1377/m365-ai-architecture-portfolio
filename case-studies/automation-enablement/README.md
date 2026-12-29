@@ -1,74 +1,52 @@
 # Automation & enablement: process discovery to business outcomes
 
-[Portfolio home](../../README.md) · [Power Platform](../../power-platform/README.md) · [Evidence register](../../evidence/claim-register.md)
+[Portfolio home](../../README.md) · [Power Platform](../../power-platform/README.md) · [Detailed case studies](production-impact.md) · [All 79 workstreams](project-directory.md)
 
-My approach starts with the people doing the work: observe the workflow, understand delays and handoffs, agree on what improvement means, and build a solution the business can operate and support. These sanitized project summaries distinguish implemented work, verified outcomes, and reference practices.
+I help teams improve how work gets done: less manual entry, clearer ownership, more reliable handoffs and better visibility. I work directly with business owners, frontline teams, IT and Security to design, build, test, pilot and deliver solutions that can be supported.
 
-## Featured case studies and project directory
+## Selected work
 
-[From business discovery to production](production-impact.md) describes five flagship project areas, the delivery lifecycle, personal responsibilities, governance, testing and business outcomes. [79-workstream directory](project-directory.md) groups related work across nine capability areas. Status reflects the scope of my actual contribution, not a count of independently deployed products.
+| Problem | What I delivered | Business value / status |
+| --- | --- | --- |
+| Requests scattered across email | [Power Apps intake and automated assignment/completion](../../power-platform/tax-service-intake/README.md). | Live core workflow; clear ownership and lifecycle visibility. |
+| Legacy form | [Power Apps modernization](../../power-platform/audit-engagement-letter/README.md), 53+ fields with conditional rules. | Original form live; later enhancements separately tracked. |
+| Repetitive support intake | [Copilot Studio with Power Automate service-desk escalation](../README.md#production-tier-1-help-desk-copilot). | Verified production ticket creation; useful handoff context. |
+| Fragile individual-owned automations | [Power Platform ownership review](../../power-platform/platform-ownership.md): about 162 flows in estate; 25 new verified edit-access additions of 28 targeted flows. | 27 of 28 accessible including two already accessible; reduced dependency on individuals. |
+| Distributed field operations | Standardized repeatable deployment, inventory visibility, staging and technician handoffs. | Operational readiness and recovery practices; no unverified uptime claim. |
 
-**🟢 Live — Production:** The specialist service-request queue is owner-confirmed live after testing and adjustments; production help-desk escalation was verified and the original engagement-letter form was live. Subsequent enhancements and design/pilot work retain their own status.
+[Read the full production-impact case studies](production-impact.md) for architecture, personal responsibilities, testing, pilot feedback and business outcomes.
+
+## Delivery lifecycle
+
+**Discover → Prioritize → Design → Build → Test → Pilot → Release → Measure → Improve**
+
+- **Value:** identify manual, repetitive and error-prone work, then rank by impact, feasibility and risk.
+- **Governance:** assess data access, connectors, DLP, environment strategy, ownership and support plans with Security and IT.
+- **Delivery:** design the application, build and test, gather pilot feedback, obtain release approval, train and support users.
+- **Operations:** monitor failures, exceptions and dependencies, maintain documentation, review user feedback and prioritize improvements.
+
+[Technical release and support practices](../../power-platform/alm-and-operations.md) · [Test scenarios](../../power-platform/testing-and-troubleshooting.md) · [Evidence](../../evidence/claim-register.md)
 
 ## Featured dashboard: automation business impact
 
 ![Illustrative Power BI-style leadership dashboard with synthetic workflow data](business-impact-dashboard.png)
 
-This demonstration translates automation activity into leadership decisions: prioritize work, compare processing minutes, monitor exceptions and adoption, and review whether to expand or refine a solution. **All numbers are synthetic; the visual is a report mockup, not a production Power BI report or actual employer results.**
+This demonstration shows how leaders can prioritize automation and measure impact. **All numbers are synthetic; this is a report mockup, not actual employer results or a production Power BI report.**
 
 [Power BI build guide and DAX measures](power-bi-build-guide.md) · [Workflow metric dataset](workflow_metrics.csv) · [Opportunity backlog](opportunity_backlog.csv) · [Reproducible dashboard generator](generate_dashboard.py)
 
-## Selected work
-
-| Business problem | My contribution | Outcome and evidence boundary |
-| --- | --- | --- |
-| Requests fragmented across email | Built a Power Apps / SharePoint queue; separated creation, assignment and completion notifications; tested category handling and recipients. | Structured ownership and visibility; end-to-end acceptance remains open. [Tax-service intake](../../power-platform/tax-service-intake/README.md) |
-| Legacy audit form | Modernized a conditional engagement-letter form with validation, typed fields and workflow notifications. | 🟢 Live — original form; later enhancements prepared for acceptance testing. [Engagement-letter app](../../power-platform/audit-engagement-letter/README.md) |
-| Repetitive support intake | Deployed a Copilot Studio assistant grounded in approved knowledge, with service-desk escalation through Power Automate. | Production ticket creation verified; no measured deflection or cost savings asserted. [Help desk](../README.md#production-tier-1-help-desk-copilot) |
-| Dependence on individual flow owners | Reviewed an approximately 162-flow estate. Added and verified service-account edit access on 25 of 28 targeted workflows; two already had access and one remained under review. | Scoped governance improvement, not a claim every connection or owner changed. [Platform ownership](../../power-platform/platform-ownership.md) |
-| Distributed field support | Standardized repeatable deployment, inventory visibility, staging and technician handoffs. | Consistent readiness and recovery practices; no unverified uptime or app-delivery claim. |
-
-## Delivery lifecycle
-
-```mermaid
-flowchart LR
- A["Observe process"] --> B["Map users and delays"]
- B --> C["Prioritize by value and risk"]
- C --> D["Design data and controls"]
- D --> E["Build and test"]
- E --> F{"Acceptance and security checks pass?"}
- F -->|No| D
- F -->|Yes| G["Release, train, support"]
- G --> H["Review outcomes and exceptions"]
- H --> C
-```
-
-Generalized delivery approach, not an exported production workflow.
-
-## Governance and maker enablement
-
-- **Ownership:** accountable business owner, priority, dependencies and support plan.
-- **Environment and data:** suitable environments, approved connectors, DLP, role-based access.
-- **Release readiness:** solutions, connection references, validation, recovery and handoff.
-- **Operations:** monitor failures, connection health, duplicate events and owner changes; retire obsolete flows with owner approval.
-- **Agent enablement:** approved knowledge, permission-aware retrieval, controlled actions and human oversight.
-
-These are governance practices and design considerations, not a claim of organization-wide rollout or that all controls were implemented.
-
 ## Measuring business impact
 
-Use workflow logs and Power BI to establish a baseline, then compare agreed time windows after adoption. Report volume and denominator to distinguish improvement from changes in demand.
+| KPI | What it tells the business |
+| --- | --- |
+| Cycle time / time to assignment | Where work waits and how routing changes affect throughput. |
+| Manual staff minutes per request | Capacity returned after automation. |
+| Exceptions and rework | Whether the automation makes the process more reliable. |
+| Adoption and completed requests | Whether the solution meets users' needs. |
+| Estimated labor value | Validated minutes saved × volume ÷ 60 × agreed loaded labor rate. Capacity value is not budget savings unless Finance verifies it. |
 
-| Measure | Definition | Decision enabled |
-| --- | --- | --- |
-| Request-to-assignment time | Median and 90th percentile of assignment minus submission timestamp | Routing and bottlenecks |
-| Manual effort | Active staff minutes per comparable request before and after | Capacity returned |
-| Exceptions and rework | Failed or reopened requests divided by relevant request volume | Stability improvements |
-| Adoption | Active users or completed requests compared with intended audience or demand | Training and usability |
-| Estimated labor value | Validated minutes saved × completed volume ÷ 60 × agreed loaded labor rate | Estimated capacity value, not realized budget savings unless Finance verifies it |
+I use comparable baselines, demand and post-release measures to evaluate impact. These are measurement definitions, not asserted production savings. See [evidence and limits](../../power-platform/evidence-and-results.md).
 
-These are proposed measurement definitions, not reported production metrics. Actual savings, adoption and financial results require comparable baseline and follow-up data and business-owner review.
+## How this applies to store and field operations
 
-The objective is a maintainable process, not just an app: visible ownership, controlled handoffs, fewer avoidable manual steps, tested integrations and clear feedback to operational teams.
-
-[Implementation details](../../power-platform/README.md) · [Test scenarios](../../power-platform/testing-and-troubleshooting.md) · [Evidence and limits](../../power-platform/evidence-and-results.md)
+The same patterns transfer to associate requests, exception handling, approvals, operational checklists, service queues and equipment readiness. A business owner establishes the priority and acceptance criteria; the platform team designs, tests, releases and monitors the solution. These are transferable examples, not claims of work performed for a retailer.
