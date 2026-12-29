@@ -42,6 +42,6 @@ Test approval, rejection with comments, long text, special characters, missing r
 
 Use the shared [release approach](../alm-and-operations.md), with test-only recipients and a dedicated UAT publication destination.
 
-App/flow work and test outputs are documented. Later presentation corrections remain in testing; final acceptance and measured engagement improvement are not claimed. No employee recognition text, names, channel identifiers, or screenshots are published.
+Core nomination, approval and Teams publication work is documented, and the owner reports the solution went live following testing and adjustments. Later presentation corrections were recorded separately; their final acceptance and measured engagement improvement are not claimed. No employee recognition text, names, channel identifiers, or screenshots are published.
 
 [Testing matrix](../testing-and-troubleshooting.md) · [Evidence](../evidence-and-results.md)
