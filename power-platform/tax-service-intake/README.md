@@ -3,9 +3,11 @@
 
 **Power Apps • SharePoint • Power Automate • Business request processing**
 
+**🟢 Live — Production (core intake and notification workflow, owner-confirmed December 2026).** Earlier test records reflect development work; later owner confirmation states the core solution went live after testing, pilot feedback and adjustments. Specific enhancements retain separate validation status.
+
 ## Business problem and contribution
 
-A specialist service team needs structured requests, understandable service categories, assignment visibility, and lifecycle notifications. The professional record reports a built Power Apps solution; the detailed evidence reviewed for this case study is strongest for SharePoint and Power Automate integration.
+A specialist service team needed structured requests, understandable service categories, assignment visibility, and lifecycle notifications. The professional record reports a built Power Apps solution; the detailed evidence reviewed for this case study is strongest for SharePoint and Power Automate integration.
 
 My contribution represented here covers request intake integration, multi-select data shaping, assignment/completion processing, and diagnosis of notification failures. The material does not establish the full canvas-app screen structure.
 
@@ -17,7 +19,7 @@ My contribution represented here covers request intake integration, multi-select
 | Distinguish a new request from an assigned request | Required correction exposed by testing |
 | Display person names instead of serialized user objects | Observed formatting defect |
 | Handle an absent assignee without sending to an empty recipient | Observed runtime failure |
-| Notify on assignment and completion | Documented workstream; complete acceptance unverified |
+| Notify on assignment and completion | Core notifications owner-confirmed live; individual enhancement acceptance not independently verified |
 | Preserve multi-select field data | Recommended write-validation control |
 
 ```mermaid
@@ -40,7 +42,7 @@ The reviewed notification payload showed a person object inserted directly into 
 
 ## Integration and troubleshooting
 
-The reviewed runtime error reported an empty recipient. A later save-time error reported an invalid reference to a data-retrieval action. These prove that the workflow still needed correction; they do not prove successful end-to-end delivery.
+The reviewed runtime error reported an empty recipient. A later save-time error reported an invalid reference to a data-retrieval action. These were historical development errors and informed correction and retesting; they do not establish the final release state by themselves.
 
 The [integration guide](../flow-integration.md) specifies recipient validation, action-reference checks, and separate event handling. Falling back to an unrelated recipient is not automatically correct: the process owner must define who receives an unassigned request. A message must not say “assigned to you” unless assignment exists.
 
@@ -50,6 +52,6 @@ A notification-only flow should avoid unnecessary list writes. If a write is nee
 
 Use [DEV/UAT/PROD controls](../alm-and-operations.md) and the [test matrix](../testing-and-troubleshooting.md). Test creation without assignment, assignment/reassignment, zero/one/many categories, missing recipient, completion, duplicate triggers, and broken action references.
 
-The work demonstrates practical integration troubleshooting using actual payloads and failures. Latest evidence leaves end-to-end acceptance open. No turnaround improvement, completed rollout, or error-rate reduction is claimed. Client records and internal service terminology are excluded.
+The work demonstrates practical integration troubleshooting using actual payloads and failures. The owner confirmed the core workflow went live following testing and adjustments. This is a reported production status, not a public execution log or independent sign-off. Specific field-protection changes and measured turnaround or error-rate improvements are not asserted. Client records and internal service terminology are excluded.
 
 [Evidence and results](../evidence-and-results.md)
