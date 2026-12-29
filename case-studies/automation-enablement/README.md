@@ -4,6 +4,14 @@
 
 My approach starts with the people doing the work: observe the workflow, understand delays and handoffs, agree on what improvement means, and build a solution the business can operate and support. These sanitized project summaries distinguish implemented work, verified outcomes, and reference practices.
 
+## Featured dashboard: automation business impact
+
+![Illustrative Power BI-style leadership dashboard with synthetic workflow data](business-impact-dashboard.png)
+
+This demonstration translates automation activity into leadership decisions: prioritize work, compare processing minutes, monitor exceptions and adoption, and review whether to expand or refine a solution. **All numbers are synthetic; the visual is a report mockup, not a production Power BI report or actual employer results.**
+
+[Power BI build guide and DAX measures](power-bi-build-guide.md) · [Workflow metric dataset](workflow_metrics.csv) · [Opportunity backlog](opportunity_backlog.csv) · [Reproducible dashboard generator](generate_dashboard.py)
+
 ## Selected work
 
 | Business problem | My contribution | Outcome and evidence boundary |

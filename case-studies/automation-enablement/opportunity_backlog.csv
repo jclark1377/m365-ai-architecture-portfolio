@@ -1,0 +1,5 @@
+Opportunity,ProcessOwner,BusinessValue1to5,Feasibility1to5,Risk1to5,Stage,NextAction
+New-hire onboarding,HR / IT,5,4,2,Pilot next,Reduce duplicate entry; confirm role matrix
+Store checklist exceptions,Store operations,4,5,2,Pilot next,High volume; owners and criteria available
+Inventory approval handoff,Merchandising,5,3,3,Discovery,Validate escalation and data ownership
+Vendor portal intake,Procurement,3,3,4,Hold for controls,Review third-party data and connector policy

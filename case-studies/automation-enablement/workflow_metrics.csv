@@ -1,0 +1,7 @@
+WorkflowID,Workflow,CompletedRequests,BaselineMinutes,CurrentMinutes,BaselineExceptions,CurrentExceptions,AutomationRequests
+INV,Inventory exception follow-up,1200,18,7,108,36,1080
+ACC,Associate access requests,800,14,5,72,24,704
+EQP,Equipment issue escalation,480,16,6,48,14,408
+TASK,Task completion checks,1000,10,4,80,30,900
+VEN,Vendor document review,360,22,12,43,18,270
+REC,Recognition approvals,240,12,5,19,7,216
