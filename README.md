@@ -14,6 +14,12 @@ I’m **Jonathan “Jay” Clark**. I connect business processes, governed infor
 
 ---
 
+## Automation & enablement
+
+**[Business process improvement and automation →](case-studies/automation-enablement/README.md)**
+
+A portfolio of hands-on workflow discovery, Power Apps and Power Automate delivery, secure Copilot Studio escalation, maker governance, operational readiness, and outcome measurement. The case study connects business needs to implemented work, verified results and an explicit continuous-improvement method.
+
 ## Explore the work
 
 <table>
@@ -37,7 +43,7 @@ Multi-site document management, destination readiness, migration planning, and s
 
 Centralized automation ownership, recovery of flows belonging to departed owners, and maintainable connection references.
 
-**Evidence:** Reported 162-flow governance transformation. Scope and production continuity are described in the project account.
+**Evidence:** Approximately 162 flows reviewed as an estate; service-account edit access verified on 25 targeted workflows. Scope and limits are documented in the project account.
 
 [Explore governance →](power-platform/platform-ownership.md) · [Claim PP-001](evidence/claim-register.md)
 
@@ -63,7 +69,7 @@ Engagement-letter modernization, employee recognition, and tax-service intake wi
 
 Grounded support, controlled escalation, and proposed boundaries between AI reasoning, enterprise knowledge, and tool execution.
 
-**Evidence:** Reported help-desk delivery; separately labeled evaluation patterns and proposed MCP architecture.
+**Evidence:** Production help-desk ticket creation verified; separately labeled evaluation patterns and proposed MCP architecture.
 
 [Explore AI patterns →](copilot-ai/README.md) · [View MCP design](mcp/tcc-core-mcp/README.md)
 
