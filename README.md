@@ -1,12 +1,14 @@
 # Jonathan “Jay” Clark | Automation & Enablement
 
-**Recruiter-friendly website:** [jclark1377.github.io](https://jclark1377.github.io/) — six selected case studies, business outcomes, and credential verification.
+**Recruiter-friendly website:** [jclark1377.github.io](https://jclark1377.github.io/) — seven selected case studies, business outcomes, and credential verification.
 
-**Business process improvement • Power Platform • Copilot Studio • Enterprise technology leadership**
+**Business process improvement • Power Platform • Copilot Studio • Enterprise technology leadership • M&A IT strategy**
 
 I help business teams replace manual workflows with practical, supportable automation. I work with process owners, IT and Security from discovery and prioritization through architecture, development, testing, pilot feedback, production rollout and continuous improvement.
 
 **Start here:** [Automation & enablement case studies](case-studies/automation-enablement/production-impact.md) · [Power Platform portfolio](power-platform/README.md) · [Business impact dashboard](case-studies/automation-enablement/README.md#featured-dashboard-automation-business-impact) · [Full project directory](case-studies/automation-enablement/project-directory.md)
+
+**[M&A IT strategy and equipment integration →](case-studies/ma-it-integration/README.md)** — acquisition planning, asset inventory, staging, vendor and contractor resource coordination, phased equipment movement and operational handoff.
 
 ## Selected projects — what I did and why it matters
 
@@ -18,6 +20,7 @@ I help business teams replace manual workflows with practical, supportable autom
 | Automation continuity and governance | [Reviewed approximately 162 flows](power-platform/platform-ownership.md); verified service-account edit access on 27 of 28 targeted flows (25 newly added, two already accessible). | Less reliance on an individual's account; scoped access review delivered. |
 | Enterprise information governance | Reviewed ownership and prioritized risk across approximately 796 SharePoint sites. | Visibility into site ownership and lifecycle risks; scope figure, not savings. |
 | Document migration and recovery | [Built repeatable PowerShell migration and reconciliation methods](case-studies/property-portfolio-dms/README.md). | 1,305-file pilot validated within its documented scope; larger migration separate. |
+| Acquisition integration and IT equipment moves | [Supported five acquisition integrations and enterprise workplace transition planning](case-studies/ma-it-integration/README.md), including inventory, staging, delivery logistics and coordination. | Acquisition and deployment readiness, asset accountability and continuity. |
 
 ## How I lead automation delivery
 
@@ -37,6 +40,7 @@ I help business teams replace manual workflows with practical, supportable autom
 | **Power Platform governance and citizen development** | [Platform ownership](power-platform/platform-ownership.md) · [ALM and operations](power-platform/alm-and-operations.md) · [Testing](power-platform/testing-and-troubleshooting.md) |
 | **Copilot Studio and applied AI** | [Production support integration](case-studies/README.md#help-desk-request-and-escalation-flow) · [AI evaluation practices](copilot-ai/README.md) · [MCP reference design](mcp/tcc-core-mcp/README.md) |
 | **Microsoft 365, infrastructure and enterprise architecture** | [Career case studies](case-studies/README.md) · [Architecture](architecture/README.md) · [DMS case study](case-studies/property-portfolio-dms/README.md) |
+| **M&A IT strategy, endpoint modernization and equipment logistics** | [Acquisition integration and equipment move planning](case-studies/ma-it-integration/README.md) |
 | **Project evidence and technical depth** | [Evidence register](evidence/claim-register.md) · [Runnable sample verification](evidence/verification-guide.md) · [79 workstreams across nine capability areas](case-studies/automation-enablement/project-directory.md) |
 
 **Microsoft certifications:** [Agentic AI Business Solutions Architect Expert (AB-100)](https://learn.microsoft.com/en-us/users/jonathanclark-3652/credentials/certification/agentic-ai-business-solutions-architect?tab=credentials-tab) · [Azure AI Apps and Agents Developer Associate (AI-103)](https://learn.microsoft.com/en-us/users/jonathanclark-3652/credentials/certification/azure-ai-apps-and-agents-developer-associate?tab=credentials-tab)
