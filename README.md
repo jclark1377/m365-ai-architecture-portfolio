@@ -1,5 +1,7 @@
 # Jonathan “Jay” Clark | Automation & Enablement
 
+**Recruiter-friendly website:** [jclark1377.github.io](https://jclark1377.github.io/) — six selected case studies, business outcomes, and credential verification.
+
 **Business process improvement • Power Platform • Copilot Studio • Enterprise technology leadership**
 
 I help business teams replace manual workflows with practical, supportable automation. I work with process owners, IT and Security from discovery and prioritization through architecture, development, testing, pilot feedback, production rollout and continuous improvement.
