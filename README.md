@@ -1,39 +1,130 @@
-# Jonathan “Jay” Clark | Automation & Enablement
+# Jonathan “Jay” Clark | Enterprise technology and business automation
 
-**Recruiter-friendly website:** [jclark1377.github.io](https://jclark1377.github.io/) — seven selected case studies, business outcomes, and credential verification.
+I design and build systems that help people take the next step in their work. Sometimes that means giving a technician the troubleshooting history behind a ticket. Other times it means giving a CIO enough evidence to make an infrastructure decision.
 
-**Business process improvement • Power Platform • Copilot Studio • Enterprise technology leadership • M&A IT strategy**
+[Project directory](case-studies/automation-enablement/project-directory.md) · [Technical evidence](evidence/README.md) · [Power Platform examples](power-platform/README.md) · [Portfolio website](https://jclark1377.github.io/)
 
-I help business teams replace manual workflows with practical, supportable automation. I work with process owners, IT and Security from discovery and prioritization through architecture, development, testing, pilot feedback, production rollout and continuous improvement.
+## Business stories
 
-**Start here:** [Automation & enablement case studies](case-studies/automation-enablement/production-impact.md) · [Power Platform portfolio](power-platform/README.md) · [Business impact dashboard](case-studies/automation-enablement/README.md#featured-dashboard-automation-business-impact) · [Full project directory](case-studies/automation-enablement/project-directory.md)
-
-**[M&A IT strategy and equipment integration →](case-studies/ma-it-integration/README.md)** — acquisition planning, asset inventory, staging, vendor and contractor resource coordination, phased equipment movement and operational handoff.
-
-## Selected projects — what I did and why it matters
-
-| Business need | My contribution | Business value / status |
+| Business question | My work | Outcome |
 | --- | --- | --- |
-| Manual request intake and follow-up | [Built a Power Apps / SharePoint service queue with Power Automate](power-platform/tax-service-intake/README.md). Routed new, assigned and completed requests. | Clear ownership, fewer manual status checks; core workflow live. |
-| Legacy forms | [Modernized an InfoPath engagement-letter form](power-platform/audit-engagement-letter/README.md) with 53+ fields, conditional logic and notifications. | Structured, validated intake; original form live. Later enhancements tracked separately. |
-| Repetitive service desk requests | [Designed and deployed a Copilot Studio support agent](case-studies/README.md#production-tier-1-help-desk-copilot) using approved knowledge and confirmed escalation to the service desk. | Support requests carry useful context; production ticket creation verified. |
-| Automation continuity and governance | [Reviewed approximately 162 flows](power-platform/platform-ownership.md); verified service-account edit access on 27 of 28 targeted flows (25 newly added, two already accessible). | Less reliance on an individual's account; scoped access review delivered. |
-| Enterprise information governance | Reviewed ownership and prioritized risk across approximately 796 SharePoint sites. | Visibility into site ownership and lifecycle risks; scope figure, not savings. |
-| Document migration and recovery | [Built repeatable PowerShell migration and reconciliation methods](case-studies/property-portfolio-dms/README.md). | 1,305-file pilot validated within its documented scope; larger migration separate. |
-| Acquisition integration and IT equipment moves | [Supported five acquisition integrations and enterprise workplace transition planning](case-studies/ma-it-integration/README.md), including inventory, staging, delivery logistics and coordination. | Acquisition and deployment readiness, asset accountability and continuity. |
+| [Can a technician pick up where the employee left off?](#service-desk) | AI and service integration | Verified ticket creation in production |
+| [Who owns the next step in a tax request?](#tax-requests) | Workflow design | One shared queue with assignment and status updates |
+| [What happens when a flow owner leaves?](#automation-continuity) | Governance | Verified maintenance access across 25 targeted flows |
+| [How do we recover financial workflows?](#financial-operations) | Production support | Four workflows restored |
+| [How do responders coordinate an incident?](#incident-response) | Security operations | Shared history and routing across five severity levels |
+| [How should leadership evaluate virtual desktops?](#virtual-desktops) | Enterprise architecture | A pilot across about 100 endpoints informed the decision |
+| [Can we recover files without losing their history?](#document-recovery) | Migration and scripting | Restored metadata on 1,085 items |
+| [How do we keep training running during repairs?](#training-labs) | Field operations | A repeatable workstation swap process across 20 labs |
+| [How do acquired teams get ready for day one?](#acquisition-integration) | Mergers and acquisitions | Equipment and licensing plans across five acquisitions |
+
+## Service desk
+
+**Warren Averett · Production**
+
+An employee could follow several troubleshooting steps and still need a technician. If the ticket started from a blank form, the employee had to repeat the story and the technician risked repeating the same advice.
+
+I used Copilot Studio to find guidance the employee could access in SharePoint. I kept the final submission under the employee’s control. After review, Power Automate sent the contact details, attempted fixes and summary to ManageEngine ServiceDesk. I matched request IDs so support staff could investigate a failed submission before retrying it.
+
+**How I checked it.** I followed a request through to a real production ticket and verified that the handoff included the troubleshooting context. The technician could start with what the employee had already tried.
+
+[See the escalation flow](case-studies/README.md#help-desk-request-and-escalation-flow)
+
+## Tax requests
+
+**Warren Averett · Production**
+
+The state and local tax team needed to know which requests were urgent, who had taken ownership and whether the requester had heard back. I mapped those handoffs with staff before building the form.
+
+I chose a shared SharePoint record so managers could assign work through Teams, email or SharePoint without creating separate queues. Power Apps captured the issue and urgency. Power Automate protected key fields, synchronized notes and notified people at submission, assignment and completion.
+
+**What changed.** After testing and rollout, managers could prioritize work in one queue. Requesters received updates as ownership and status changed.
+
+[Explore tax intake](power-platform/tax-service-intake/README.md) · [Compare the 53+ field audit form](power-platform/audit-engagement-letter/README.md)
+
+## Automation continuity
+
+**Warren Averett · Access review and remediation**
+
+A flow can run successfully while its original owner is the only person who can repair it. I reviewed owners, connections and dependencies so the support team could see where an absence would put a business process at risk.
+
+I checked 28 flows for service account access. I applied edit rights to 25 flows and verified all 25 changes. I tracked the permissions separately from the connections used when each flow runs.
+
+**Why that distinction matters.** An editor can repair a flow. The flow can still depend on a departing employee’s credentials. I treat connection ownership as a separate support check.
+
+[Review the ownership controls](power-platform/platform-ownership.md)
+
+## Financial operations
+
+**Warren Averett · Production recovery**
+
+When a financial data workflow fails, the accounting team needs to distinguish a broken process from an individual account that needs review. I traced the TAS Datapack process from QuickBooks exports through account matching and data entry.
+
+**What changed.** I restored four Power Automate workflows, including exception logging. Staff could identify unmatched accounts and focus their review on those records. The important design decision was to preserve enough information for a person to resolve an exception.
+
+## Incident response
+
+**Warren Averett · Workflow delivery**
+
+Responders needed to see who acknowledged an incident and where the next escalation belonged. I worked with the security team on nine Power Automate flows covering acknowledgment, assignment, escalation and updates.
+
+I used Teams for time-sensitive alerts across five severity levels and restricted SharePoint lists for incident records and activity history. Duplicate checks helped keep repeat reports from generating parallel work.
+
+**What changed.** Responders could follow an incident from assignment through its status history without reconstructing the sequence from separate messages.
+
+## Virtual desktops
+
+**Missile Defense Agency · Pilot and investment decision**
+
+Leadership needed to weigh cost against how well a virtual desktop would work for employees. A pricing comparison alone could not answer the usability question.
+
+I coordinated a pilot across approximately 100 endpoints, gathered user feedback and presented cost and usability trade-offs to the CIO. The agency selected Azure Virtual Desktop.
+
+**My contribution.** I organized the pilot and turned observations into a decision leadership could act on. The pilot count describes the evaluation scope.
+
+[Explore the agency architecture work](case-studies/README.md#missile-defense-agency-dod)
+
+## Document recovery
+
+**The Cyber Consultants · SharePoint migration and recovery**
+
+A copied document can appear in the right folder and still have the wrong author or modification date. I compared source and destination inventories and built PnP PowerShell scripts to resume batches and isolate exceptions without repeating completed work.
+
+**What I verified.** I restored authorship and timestamp metadata for 1,085 items. In a separate analysis of 5,090 documents, I identified 1,495 candidate dates. I kept those suggestions offline for review and made no SharePoint changes during that analysis.
+
+[Explore migration and reconciliation](case-studies/property-portfolio-dms/README.md)
+
+## Training labs
+
+**SAIC · Field operations**
+
+A failed workstation could interrupt a scheduled flight simulation. Across 20 labs, waiting for each repair put training at risk, especially where connectivity was limited.
+
+I standardized workstation images with Microsoft Deployment Toolkit and PowerShell, prepared spare units and trained staff on the swap procedure. Power BI brought outages and equipment availability together so supervisors could see which schedules were at risk.
+
+**What changed.** Staff could swap in a prepared workstation and resume training while the original unit was being repaired.
+
+[Explore deployment methods](case-studies/README.md#saic)
+
+## Acquisition integration
+
+**Avenu Insights and Lockheed Martin · Transition planning and delivery**
+
+An acquisition creates a practical question for each incoming employee. Will the equipment, software and access they need be ready on the day they move?
+
+At Avenu, I standardized the IT assessment across five acquisitions. I compared device inventories, warranties and licenses to identify what could be reused and what required purchasing. I coordinated staging and delivery with vendors and contractors.
+
+At Lockheed Martin, I worked with support and security teams on Microsoft 365 integration planning for about 2,000 users. We identified access gaps and agreed on cutover and rollback criteria before moving employees.
+
+**What changed.** The teams had a common basis for purchase decisions and a way to identify issues that should delay a transition.
+
+[See equipment staging and handoff](case-studies/ma-it-integration/README.md)
+
+[Back to business stories](#business-stories)
 
 ## Proposed architecture
 
 [Invoice automation for a legacy accounting system](case-studies/invoice-automation/README.md) — A design for using Power Automate Desktop on an Azure VM to enter approved invoices. Includes duplicate checks, recovery after an uncertain submission, and pilot acceptance tests.
-
-## How I lead automation delivery
-
-1. Observe current processes; identify delays, handoffs, exceptions and manual effort.
-2. Prioritize opportunities by business value, feasibility, risk and readiness.
-3. Design the solution and data model with business owners, IT and Security.
-4. Build, test and pilot; gather user feedback and fix issues before release.
-5. Deploy with ownership, support documentation, training and ongoing monitoring.
-6. Use Power BI and workflow metrics to measure cycle time, exceptions, adoption and capacity returned; refine based on results.
 
 ## Explore my capabilities
 
