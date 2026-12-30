@@ -10,10 +10,24 @@ Prepare people, workplace technology, equipment and support processes for a seam
 
 | Experience | Contribution |
 | --- | --- |
-| Avenu Insights | Supported five acquisition integrations, including endpoint discovery, inventory and lifecycle planning, procurement/deployment coordination, user transition and standardized support practices. |
+| Avenu Insights | Supported five acquisition integrations, including endpoint discovery, inventory and lifecycle planning, procurement/deployment coordination, user transition and standardized support practices, with contractor and vendor resource management. |
 | Lockheed Martin | Contributed to enterprise M365 collaboration integration and Windows modernization planning within an environment serving approximately 2,000 users. Coordinated equipment standardization, staging, imaging, onboarding, pilot rollout and feedback. |
 
-The acquisition count describes engagements supported, not transactions personally led from due diligence to close. The user count describes the enterprise environment, not completed migrations. No unpublished financial outcomes are asserted.
+Also managed contractors and vendor resources at Avenu Insights, Birmingham-Jefferson County Transit Authority (BJCTA), and Cunningham Pathology.
+
+The acquisition count describes engagements supported, not transactions personally led from due diligence to close. The user count describes the enterprise environment, not completed migrations. Impact figures below are résumé-reported and clearly scoped.
+
+## Reported impact and scope analysis
+
+| Metric | Reported result | Interpretation |
+| --- | --- | --- |
+| Acquisition integration support | 5 acquisitions (Avenu Insights) | Engagement scope, not transactions personally owned end to end. |
+| IT spend reduction | 24% (Avenu Insights) | Reported consolidation and standardization outcome; not solely attributable to me. Normalized cost index: 100 → 76. |
+| Workplace integration planning | ~2,000 users (Lockheed Martin) | Enterprise environment scope, not completed migrations. |
+| Endpoint deployment time | 68% reduction (BJCTA) | Reported standardization outcome. Normalized time index: 100 → 32. |
+| Endpoint deployment scope | 750+ endpoints (BJCTA) | Deployment scope, not a sample size for statistical inference. |
+
+Normalized index = 100 × (1 − reported percent reduction / 100). These indices translate reported percentages into a relative baseline; actual baseline dollars, duration, variances and underlying samples are not public. The data cannot establish a causal estimate or confidence interval. No quantified contractor, logistics or vendor savings are asserted.
 
 ## Illustrative delivery playbook
 
