@@ -22,6 +22,10 @@ I help business teams replace manual workflows with practical, supportable autom
 | Document migration and recovery | [Built repeatable PowerShell migration and reconciliation methods](case-studies/property-portfolio-dms/README.md). | 1,305-file pilot validated within its documented scope; larger migration separate. |
 | Acquisition integration and IT equipment moves | [Supported five acquisition integrations and enterprise workplace transition planning](case-studies/ma-it-integration/README.md), including inventory, staging, delivery logistics and coordination. | Acquisition and deployment readiness, asset accountability and continuity. |
 
+## Proposed architecture
+
+[Invoice automation for a legacy accounting system](case-studies/invoice-automation/README.md) — A design for using Power Automate Desktop on an Azure VM to enter approved invoices. Includes duplicate checks, recovery after an uncertain submission, and pilot acceptance tests.
+
 ## How I lead automation delivery
 
 1. Observe current processes; identify delays, handoffs, exceptions and manual effort.
